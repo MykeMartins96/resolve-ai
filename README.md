@@ -5,7 +5,7 @@ Aplicação web desenvolvida para centralizar chamados, gerenciar clientes e aux
 
 ## 📸 Preview
 
-<img src="./assets/dashboard.png" width="100%" alt="Dashboard ResolveAI" />
+<img src="./src/assets/Captura%20de%20tela%202026-12-30%20222231.png" width="100%" alt="Dashboard ResolveAI" />
 
 ## 🎯 Funcionalidades
 
